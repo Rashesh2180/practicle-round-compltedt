@@ -1,0 +1,86 @@
+/* ✅ Define Custom Colors as CSS Variables */
+:root {
+  --bs-primary: #FF6B6B;    /* Figma Primary */
+  --bs-secondary: #4ECDC4;  /* Figma Secondary */
+  --bs-accent: #FFE66D;     /* Accent color */
+  --bs-dark: #1A1A1A;
+  --bs-light: #F7F7F7;
+}
+
+/* ✅ Override Bootstrap Utility Classes */
+.bg-primary { background-color: var(--bs-primary) !important; }
+.text-primary { color: var(--bs-primary) !important; }
+.btn-primary {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+}
+.btn-primary:hover {
+  background-color: #e35a5a !important;
+  border-color: #e35a5a !important;
+}
+
+.bg-secondary { background-color: var(--bs-secondary) !important; }
+.text-secondary { color: var(--bs-secondary) !important; }
+.btn-secondary {
+  background-color: var(--bs-secondary) !important;
+  border-color: var(--bs-secondary) !important;
+}
+.btn-secondary:hover {
+  background-color: #3bb6ae !important;
+  border-color: #3bb6ae !important;
+}
+
+/* ✅ Custom Font Sizes */
+.fs-7 { font-size: 3rem; }    /* 48px */
+.fs-8 { font-size: 3.5rem; }  /* 56px */
+.fs-9 { font-size: 4rem; }    /* 64px */
+
+@media (max-width: 992px) {
+  .fs-9 { font-size: 3rem; }
+  .fs-8 { font-size: 2.75rem; }
+}
+@media (max-width: 768px) {
+  .fs-9 { font-size: 2.5rem; }
+  .fs-8 { font-size: 2rem; }
+}
+
+/* ✅ Hero Section Styling */
+.hero-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background-color: var(--bs-light);
+  color: var(--bs-dark);
+}
+
+/* ✅ Swiper Customization */
+.swiper {
+  padding-bottom: 40px;
+}
+
+.swiper-pagination-bullet {
+  background-color: var(--bs-primary);
+  opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  background-color: var(--bs-primary);
+  color: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+}
+        
